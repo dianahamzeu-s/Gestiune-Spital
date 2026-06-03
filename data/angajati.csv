@@ -1,0 +1,7 @@
+rol,id,nume,prenume,salariu,extra1,extra2
+Medic,1,kamzhat,Chimaev,2000,Neutoxiologie,3
+Medic,2,Ionescu,Alexandru,8500,Cardiologie,12
+Medic,3,Popescu,Maria,9200,Chirurgie,18
+Medic,4,Dumitrescu,Radu,7800,Neurologie,8
+Asistent,5,Manea,Elena,4200,ATI,
+Asistent,6,Stoica,Bogdan,3900,Urgente,

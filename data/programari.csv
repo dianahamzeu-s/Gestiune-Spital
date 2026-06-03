@@ -1,0 +1,5 @@
+id,id_pacient,id_medic,data,ora,motiv,status
+1,1,1,2005-10-11,13:55,Boala,ANULATA
+2,1,1,2025-03-15,09:00,Control cardiac,PLANIFICATA
+3,2,2,2025-03-16,10:30,Consultatie pre-operatorie,PLANIFICATA
+4,3,3,2025-03-17,11:00,EEG si evaluare neurologica,PLANIFICATA

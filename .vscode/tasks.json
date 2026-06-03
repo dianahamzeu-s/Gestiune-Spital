@@ -1,0 +1,77 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build: Spital (g++)",
+      "type": "shell",
+     "command": "C:/msys64/mingw64/bin/g++.exe"
+      "args": [
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-g",
+        "src/main.cpp",
+        "src/Angajat.cpp",
+        "-Iinclude",
+        "-o",
+        "build/spital"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+      "problemMatcher": ["$gcc"],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Run: Spital",
+      "type": "shell",
+      "command": "./build/spital",
+      "dependsOn": "Build: Spital (g++)",
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Build: Teste",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "-Wall",
+        "-g",
+        "tests/test_spital.cpp",
+        "src/Angajat.cpp",
+        "-Iinclude",
+        "-o",
+        "build/teste"
+      ],
+      "group": "build",
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Run: Teste",
+      "type": "shell",
+      "command": "./build/teste",
+      "dependsOn": "Build: Teste",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Build All",
+      "dependsOn": ["Build: Spital (g++)", "Build: Teste"],
+      "group": "build"
+    }
+  ]
+}

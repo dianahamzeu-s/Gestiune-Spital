@@ -1,0 +1,6 @@
+build/
+logs/*.log
+*.exe
+*.o
+*.out
+.DS_Store

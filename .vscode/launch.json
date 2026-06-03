@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug: Spital",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/spital",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": true,
+      "MIMode": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ],
+      "preLaunchTask": "Build: Spital (g++)"
+    },
+    {
+      "name": "Debug: Teste",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/teste",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": true,
+      "MIMode": "gdb",
+      "preLaunchTask": "Build: Teste"
+    }
+  ]
+}
